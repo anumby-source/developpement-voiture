@@ -6,8 +6,6 @@ How to run custom inference on a ESP32 cam using Edge Impulse.
 
 ### Material
 
-![esp32-cam](Documentation/esp32-cam.jpg)
-
 This code has been tested the AI Thinker ESP32 Cam module. It should work the same with the Wrover board or an board that has PSRAM. 
 
 To use this board, please select your board in the Arduino code the following lines:
